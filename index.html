@@ -1,3 +1,7 @@
+ **Yes!** You can edit index.html while your website is live. Every time you click **Commit changes...** on GitHub, GitHub Pages automatically rebuilds and updates your live site within about 1–2 minutes (you don't need to touch Settings → Pages again).
+### Updated index.html (Screenshot Layout + All 8 Written Requirements)
+Go to your index.html on GitHub, click the **pencil icon** (Edit this file), delete everything inside, paste this exact code, and click **Commit changes...**:
+```html
 <!doctype html>
 <html lang="en">
   <head>
@@ -19,35 +23,133 @@
   </head>
   <body>
     <!-- 8. Bootstrap container-fluid & grid system -->
-    <div class="container-fluid py-5">
-      <div class="row justify-content-center text-center">
-        <div class="col-md-8">
-          
+    <div class="container-fluid py-4">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+
           <!-- 1. Main Heading (h1) -->
-          <h1 class="display-4 fw-bold text-success">Carbon Footprint Calculator</h1>
-          
+          <h1 class="text-center fw-bold mb-2">Carbon Footprint Calculator</h1>
+
           <!-- 2. Subheading (h2) -->
-          <h2 class="h3 text-secondary mb-4">Climate change is real!!</h2>
-          
-          <!-- 3. Introduction Paragraph (p) -->
-          <p class="lead mb-4">
-            Every day, our choices impact the planet. Understanding your carbon footprint is the first step toward building a cleaner, more sustainable future for everyone.
-          </p>
-          
-          <!-- 4. Image (img) -->
-          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Environmental sustainability" class="hero-img shadow-sm mb-4">
-          
-          <!-- 5. Secondary Heading (h4) -->
-          <h4 class="fw-semibold mt-3">Ready to see how much impact you make?</h4>
-          
-          <!-- 6. Supporting Paragraph (p) -->
-          <p class="text-muted mb-4">
-            Small changes in your daily energy use, travel, and diet can make a huge difference in reducing greenhouse gas emissions. Take a moment to assess your footprint today.
-          </p>
-          
-          <!-- 7. Blue "Calculate" Button (<a> tag) -->
-          <a href="#" class="btn btn-primary btn-lg px-5">Calculate</a>
-          
+          <h2 class="h4 text-center text-secondary mb-3">Climate change is real!!</h2>
+
+          <!-- Tabs row matching the screenshot -->
+          <div class="d-flex justify-content-between align-items-center flex-wrap mb-3 border-bottom pb-2">
+            <ul class="nav nav-tabs border-0" id="calculatorTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-semibold" id="general-tab" data-bs-toggle="tab" data-bs-target="#general" type="button" role="tab">General</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="home-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab">Home</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="travel-tab" data-bs-toggle="tab" data-bs-target="#travel" type="button" role="tab">Travel</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="food-tab" data-bs-toggle="tab" data-bs-target="#food" type="button" role="tab">Food</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="electronics-tab" data-bs-toggle="tab" data-bs-target="#electronics" type="button" role="tab">Electronic usage</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="shopping-tab" data-bs-toggle="tab" data-bs-target="#shopping" type="button" role="tab">Shopping</button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button class="nav-link text-secondary" id="result-tab" data-bs-toggle="tab" data-bs-target="#result" type="button" role="tab">Result</button>
+              </li>
+            </ul>
+            <a href="#intro" class="btn btn-success btn-sm px-3 mt-2 mt-md-0">Home</a>
+          </div>
+
+          <!-- Card matching the screenshot -->
+          <div class="card shadow-sm mb-5 mx-auto" style="max-width: 720px;">
+            <div class="card-header bg-success text-white text-center fw-semibold">
+              Fill the form below
+            </div>
+            <div class="card-body">
+              <div class="tab-content" id="calculatorTabsContent">
+                <!-- General Tab (Visible by default) -->
+                <div class="tab-pane fade show active" id="general" role="tabpanel">
+                  <form>
+                    <div class="row mb-3 align-items-center">
+                      <label for="nameInput" class="col-sm-4 col-form-label">Name</label>
+                      <div class="col-sm-8">
+                        <input type="text" class="form-control" id="nameInput" placeholder="Enter your name">
+                      </div>
+                    </div>
+                    <div class="row mb-3 align-items-center">
+                      <label for="ageInput" class="col-sm-4 col-form-label">Age</label>
+                      <div class="col-sm-8">
+                        <input type="number" class="form-control" id="ageInput" placeholder="Enter your age">
+                      </div>
+                    </div>
+                    <div class="row mb-3 align-items-center">
+                      <label for="countrySelect" class="col-sm-4 col-form-label">Country</label>
+                      <div class="col-sm-8">
+                        <select class="form-select" id="countrySelect">
+                          <option selected>Saudi Arabia</option>
+                          <option>United Arab Emirates</option>
+                          <option>Egypt</option>
+                          <option>United Kingdom</option>
+                          <option>United States</option>
+                          <option>Other</option>
+                        </select>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+
+                <!-- Other tabs (hidden by default) -->
+                <div class="tab-pane fade" id="home" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Home energy usage form fields go here.</p>
+                </div>
+                <div class="tab-pane fade" id="travel" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Travel and transportation form fields go here.</p>
+                </div>
+                <div class="tab-pane fade" id="food" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Food and diet form fields go here.</p>
+                </div>
+                <div class="tab-pane fade" id="electronics" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Electronic usage form fields go here.</p>
+                </div>
+                <div class="tab-pane fade" id="shopping" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Shopping habits form fields go here.</p>
+                </div>
+                <div class="tab-pane fade" id="result" role="tabpanel">
+                  <p class="text-muted text-center mb-0">Your estimated carbon footprint result will appear here.</p>
+                </div>
+              </div>
+            </div>
+            <div class="card-footer text-center bg-light">
+              <button type="button" class="btn btn-success px-4 me-2">Prev</button>
+              <button type="button" class="btn btn-success px-4">Next</button>
+            </div>
+          </div>
+
+          <!-- Additional Written Project Requirements (3–7) -->
+          <div id="intro" class="row justify-content-center text-center mt-4">
+            <div class="col-md-8">
+              <!-- 3. Introduction Paragraph (p) -->
+              <p class="lead mb-4">
+                Every day, our choices impact the planet. Understanding your carbon footprint is the first step toward building a cleaner, more sustainable future for everyone.
+              </p>
+
+              <!-- 4. Image (img) -->
+              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Environmental sustainability" class="hero-img shadow-sm mb-4">
+
+              <!-- 5. Secondary Heading (h4) -->
+              <h4 class="fw-semibold mt-3">Ready to see how much impact you make?</h4>
+
+              <!-- 6. Supporting Paragraph (p) -->
+              <p class="text-muted mb-4">
+                Small changes in your daily energy use, travel, and diet can make a huge difference in reducing greenhouse gas emissions. Take a moment to assess your footprint today.
+              </p>
+
+              <!-- 7. Blue "Calculate" Button (<a> tag) -->
+              <a href="#calculatorTabs" class="btn btn-primary btn-lg px-5">Calculate</a>
+            </div>
+          </div>
+
         </div>
       </div>
     </div>
@@ -56,3 +158,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
   </body>
 </html>
+
+```
+After you click **Commit changes...**, wait 1–2 minutes and refresh your live website URL—it will update automatically!
