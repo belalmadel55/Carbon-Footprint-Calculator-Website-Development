@@ -4,18 +4,55 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Carbon Footprint Calculator</title>
-    <!-- Bootstrap CSS -->
+    <!-- Bootstrap CSS (Required) -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+      .hero-img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+    </style>
   </head>
   <body>
-    <div class="container-fluid py-4">
-      <h1>Carbon Footprint Calculator</h1>
-      <p>Calculate your environmental impact below.</p>
-      
-      <!-- Your Bootstrap components (tabs, cards, forms, buttons) will go here -->
+    <!-- 8. Bootstrap container-fluid & grid system -->
+    <div class="container-fluid py-5">
+      <div class="row justify-content-center text-center">
+        <div class="col-md-8">
+          
+          <!-- 1. Main Heading (h1) -->
+          <h1 class="display-4 fw-bold text-success">Carbon Footprint Calculator</h1>
+          
+          <!-- 2. Subheading (h2) -->
+          <h2 class="h3 text-secondary mb-4">Climate change is real!!</h2>
+          
+          <!-- 3. Introduction Paragraph (p) -->
+          <p class="lead mb-4">
+            Every day, our choices impact the planet. Understanding your carbon footprint is the first step toward building a cleaner, more sustainable future for everyone.
+          </p>
+          
+          <!-- 4. Image (img) -->
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=800&q=80" alt="Environmental sustainability" class="hero-img shadow-sm mb-4">
+          
+          <!-- 5. Secondary Heading (h4) -->
+          <h4 class="fw-semibold mt-3">Ready to see how much impact you make?</h4>
+          
+          <!-- 6. Supporting Paragraph (p) -->
+          <p class="text-muted mb-4">
+            Small changes in your daily energy use, travel, and diet can make a huge difference in reducing greenhouse gas emissions. Take a moment to assess your footprint today.
+          </p>
+          
+          <!-- 7. Blue "Calculate" Button (<a> tag) -->
+          <a href="#" class="btn btn-primary btn-lg px-5">Calculate</a>
+          
+        </div>
+      </div>
     </div>
 
-    <!-- Bootstrap JS -->
+    <!-- Bootstrap JS (Required) -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
   </body>
 </html>
